@@ -2,7 +2,7 @@
 
 An interactive web-based visualization of the Lightning Network, updated daily, developed by **Bitcoin Data Labs**. Explore Lightning Network nodes and channels through an intuitive interface with advanced filtering, bridge analysis, and real-time statistics.
 
-🔗 **[Live Demo](https://sorukumar.github.io/ln-graph-viz/)**
+🔗 **[Live Demo](https://bitcoindatalabs.org/ln-graph-viz/)**
 
 ## Features
 
