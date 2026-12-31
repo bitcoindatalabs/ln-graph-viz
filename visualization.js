@@ -775,7 +775,8 @@ async function initVisualization(jsonFile) {
     await destroyVisualization();
 
     // Load the JSON data
-    return fetch(jsonFile)
+    const resolvedUrl = /^https?:\/\//i.test(jsonFile) ? jsonFile : ('https://bitcoindatalabs.org/lightning-data/data/graph/' + String(jsonFile).replace(/^(\.?\/)?data\/(graph\/)?/, ''));
+    return fetch(resolvedUrl)
         .then(response => {
             if (!response.ok) {
                 throw new Error(`Failed to load ${jsonFile}: ${response.status} ${response.statusText}`);
